@@ -14,22 +14,23 @@ Schedule 30 to 45 minutes to review this syllabus. College-age readers [typicall
 The syllabus is organized into these sections:
 
 1. [[Policies]]
+2. [[Communication project]]
 2. [[Assignments]]
-  1. [[The communication project|Communication project]]
-3. Appendices
-  * [[Comm B|Comm B requirements]]
-  * [[Citation guidelines]]
+
+## Appendices
+Know where to find this information when you need it.
+
+  * [[Citation guidelines|Citation]]
   * [[Grammar and style]]
+  * [[Comm B|Comm B requirements]]
 
 I encourage you to keep a list of questions as you review this material. If you see an error or opportunity for clarity, I invite you to submit a pull request. 
 
 # Course overview
 __Email__ mike.shapiro@wisc.edu  
+
 __Office__ Mechanical Engineering 2011
+
 __Office hours__ Sign up here
-__Sections__
-* MW 8:35–9:50 AM (LEC 004), Engineering Hall 2345
-* MW 10:15–11:30 AM (LEC 002), Mechanical Engineering 1163
-* MW 2:30–3:45 PM (LEC 013), Engineering Hall 2345
 
 [1]: https://www.ncbi.nlm.nih.gov/pubmed/21169577
